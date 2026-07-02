@@ -2,7 +2,7 @@ import { useState } from "react";
 import "./App.css";
 import Header from "./components/Header";
 import Summary from "./components/Summary";
-import TransactionForm from "./components/TransactionForm";
+import TransactionForm from "./components/TransactionForm.";
 import TransactionList from "./components/TransactionList";
 
 function App() {
